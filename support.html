@@ -28,6 +28,7 @@ th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vert
 nav { font-size: 0.92rem; color: var(--muted); }
 nav a { margin-right: 12px; }
 footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
+.old { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -52,6 +53,8 @@ footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
 <li>연결이 자꾸 끊기면 전원이 부족하거나 접촉이 나쁠 수 있어요. 충전 겸용 OTG 젠더나 전원 허브를 써 보세요.</li>
 <li>그래도 안 되면 앱에서 [연결 진단]을 열어 보세요. 단계마다 무엇을 확인했는지와 해 볼 일을 알려 줘요.</li>
 </ol>
+<h3 id="wifi">Wi-Fi로 연결하는 내시경</h3>
+<p>Wi-Fi 내시경은 카메라가 만든 Wi-Fi로 영상을 보내서 그 제조사의 앱으로 봐야 해요. Seewire는 USB 선으로 폰에 꽂는 카메라(UVC)만 보여 줘요. 카메라에 USB 선이 달려 있어도 그 선이 충전용이고 영상은 Wi-Fi로 보내는 제품이면 Seewire로 볼 수 없어요. 상자나 설명서에 "Wi-Fi", "앱 설치", "핫스팟"이 있으면 Wi-Fi 내시경이에요.</p>
 <h3>꽂을 때 ‘항상’을 고를 수 없어요</h3>
 <p>마이크가 달린 카메라(웹캠 등)는 Android가 마이크 권한이 없는 앱을 그 기기의 ‘항상’ 앱으로 두지 못하게 해요. 그래서 카메라를 꽂을 때 뜨는 창에서 Seewire를 고르면 [항상]이 꺼져 있고, 앱에 녹음 권한이 없다는 경고가 보여요. Seewire에 마이크 권한을 허용하면(설정 &gt; 녹화 &gt; 마이크 권한, 또는 연결 진단 6단계의 [마이크 권한 허용]) 다음에 꽂을 때부터 ‘항상’을 고를 수 있어요. Seewire는 소리와 함께 녹화할 때만 마이크를 써요.</p>
 <h3>문제 신고</h3>
@@ -88,6 +91,14 @@ footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
 <li>다 받으면 "업데이트를 받았어요"가 보이고, [다시 시작]을 누를 때만 앱이 다시 시작돼요. 녹화나 타임랩스 중에는 이 버튼을 보이지 않아요.</li>
 <li>새 버전이 나와도 Google Play가 알려 주기까지 시간이 걸릴 수 있어요. Play 스토어 앱에서 언제든 업데이트할 수 있어요.</li>
 </ul>
+<h3>익명 사용 통계</h3>
+<ul>
+<li>(1.0.4부터) 앱을 고치고 연결 성공률을 재려고 익명 사용 통계를 보내요: 처음 연결 결과(성공·실패와 실패한 진단 단계, 카메라 제품 번호, 칩셋 제조사, Android 버전)와 앱을 쓴 날의 요약(연결 시도·성공·실패 수, 사진·영상 저장 여부, 기능 사용 횟수).</li>
+<li>사진·영상, 폰 모델명, 광고 ID, 계정, 위치는 보내지 않아요. 누가 보냈는지 알 수 있는 번호도 넣지 않아요.</li>
+<li>끄는 법: 설정 &gt; 앱 정보 &gt; "익명 사용 통계 보내기". 끄면 아직 보내지 않은 기록도 지워요. 꺼도 모든 기능을 쓸 수 있어요.</li>
+<li>유럽경제지역·영국·스위스에서는 처음에 물어보고, [보내기]를 고를 때만 보내요.</li>
+<li>자세한 내용은 <a href="https://seewire.wavefound.net/">개인정보 처리방침</a>에 있어요.</li>
+</ul>
 <h3>내 문제 신고 지우기</h3>
 <p>설정 &gt; 보낸 문제 신고에서 신고 번호(SW-로 시작)를 확인해 contact@wavefound.net로 보내 주세요. 그 번호의 문제 신고, 재현 데이터, 답변을 모두 지워요.</p>
 <h3>연락처</h3>
@@ -115,6 +126,8 @@ footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
 <li>If the connection keeps dropping, the camera may not be getting enough power, or the contact may be poor. Try an OTG adapter with charging or a powered USB hub.</li>
 <li>If it still doesn't work, open Connection diagnostics in the app. It shows what it checked at each step and what to try next.</li>
 </ol>
+<h3 id="wifi-en">Wi-Fi endoscopes</h3>
+<p>Wi-Fi endoscopes send video over their own Wi-Fi network, so you need the maker's app to watch them. Seewire only shows cameras plugged into the phone with a USB cable (UVC). Even if the camera has a USB cable, it won't work with Seewire if the cable is only for charging and the video goes over Wi-Fi. If the box or manual mentions "Wi-Fi", "install the app" or "hotspot", it is a Wi-Fi endoscope.</p>
 <h3>I can't choose "Always" when I plug the camera in</h3>
 <p>For cameras with a microphone (webcams and some endoscopes), Android doesn't let an app without the Microphone permission be set as the "Always" app for that device. So in the window that appears when you plug the camera in, "Always" is greyed out for Seewire, with a warning that the app hasn't been granted record permission. Allow the Microphone permission for Seewire (Settings &gt; Recording &gt; Microphone permission, or "Allow microphone" in step 6 of Connection diagnostics), and "Always" becomes available the next time you plug it in. Seewire uses the microphone only when you record with sound.</p>
 <h3>Problem reports</h3>
@@ -150,6 +163,14 @@ footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
 <li>A few days after a new version comes out, an "A new version is available" card also appears at the bottom of the gallery or Settings. If you tap Close on the card, the card won't remind you about that version again.</li>
 <li>When it's ready you'll see "Update downloaded". The app restarts only when you tap Restart, and that button doesn't appear while you're recording or taking a time-lapse.</li>
 <li>Google Play may take a while to report a new version. You can always update from the Play Store app.</li>
+</ul>
+<h3>Anonymous usage statistics</h3>
+<ul>
+<li>(From 1.0.4) To fix the app and measure how often connections succeed, the app sends anonymous usage statistics: the first connection result (success or failure and the diagnostics step that failed, the camera's product ID, the chipset maker and the Android version) and a summary of each day you use the app (how many connections were tried, succeeded and failed, whether you saved photos or videos, and how often features were used).</li>
+<li>Photos and videos, your phone model, advertising ID, account and location are never sent, and no number that could tell who sent them is included.</li>
+<li>To turn it off: Settings &gt; About &gt; Send anonymous usage statistics. Turning it off also deletes records that haven't been sent yet. Every feature works with it off.</li>
+<li>In the EEA, the UK and Switzerland, the app asks first and sends statistics only if you choose Send.</li>
+<li>See the <a href="https://seewire.wavefound.net/en.html">privacy policy</a> for details.</li>
 </ul>
 <h3>Delete a problem report</h3>
 <p>Find the report number (it starts with SW-) in Settings &gt; Sent problem reports and email it to contact@wavefound.net. We delete that report, its reproduction data and the answer.</p>
