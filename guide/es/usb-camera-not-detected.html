@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>El teléfono Android no detecta el endoscopio o la cámara USB</title>
+<meta name="description" content="¿Tu teléfono Android no detecta un endoscopio, un boroscopio o una webcam USB? Revisa la compatibilidad con host USB (OTG), el interruptor de OTG en la configuración, la pantalla de bloqueo, el adaptador y el cable, y si la cámara es un modelo Wi-Fi.">
+<link rel="canonical" href="https://seewire.wavefound.net/guide/es/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="en" href="https://seewire.wavefound.net/guide/en/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="es" href="https://seewire.wavefound.net/guide/es/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seewire.wavefound.net/guide/pt-BR/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="id" href="https://seewire.wavefound.net/guide/id/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="ru" href="https://seewire.wavefound.net/guide/ru/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="ko" href="https://seewire.wavefound.net/guide/ko/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="x-default" href="https://seewire.wavefound.net/guide/en/usb-camera-not-detected.html">
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --text: #1d2125; --muted: #5b6670; --line: #d9dee2; --accent: #087f76; --code: #f1f3f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111416; --text: #e7eaec; --muted: #a3adb4; --line: #2c3236; --accent: #3ccfc0; --code: #1c2124; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 16px; }
+h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 28px 0 8px; }
+p, ul, ol { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; overflow-wrap: anywhere; }
+.table { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+nav { font-size: 0.92rem; color: var(--muted); }
+nav a { margin-right: 12px; }
+footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
+.old { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../en/usb-camera-not-detected.html" hreflang="en" lang="en">English</a><a href="../pt-BR/usb-camera-not-detected.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../id/usb-camera-not-detected.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../ru/usb-camera-not-detected.html" hreflang="ru" lang="ru">Русский</a><a href="../ko/usb-camera-not-detected.html" hreflang="ko" lang="ko">한국어</a></nav>
+<h1>El teléfono Android no detecta el endoscopio o la cámara USB</h1>
+<p>Si una app de cámara indica que no se detecta ningún dispositivo USB, es que el propio teléfono aún no ha detectado la cámara, así que el problema ocurre antes de que la cámara llegue a cualquier app. Estas comprobaciones cubren las causas más comunes.</p>
+<h2>¿El teléfono es compatible con dispositivos USB (OTG)?</h2>
+<ul>
+<li>Los teléfonos Android conectan las cámaras USB en el modo host USB, también llamado OTG. La documentación para desarrolladores de Android señala que no se garantiza que todos los dispositivos Android lo admitan.</li>
+<li>Si un teléfono indica que no es compatible con dispositivos USB (OTG), puede que no funcione con cámaras USB.</li>
+</ul>
+<h2>Activa OTG en la configuración</h2>
+<p>Algunos teléfonos necesitan que actives OTG en la configuración antes de poder detectar una cámara USB. En algunos de ellos, el interruptor se desactiva solo después de unos minutos sin uso, así que enchufa la cámara justo después de activarlo. Los nombres de los menús pueden variar según el teléfono y la versión, por ejemplo:</p>
+<ul>
+<li>OPPO: Configuración &gt; Configuración adicional (Additional Settings) &gt; Conexión OTG (OTG Connection).</li>
+<li>OnePlus: Configuración &gt; Configuración adicional (Additional settings) &gt; Conexión OTG (OTG connection); en versiones anteriores, Configuración &gt; Sistema (System) &gt; Almacenamiento OTG (OTG storage). Esta opción se desactiva sola después de 10 minutos sin uso.</li>
+<li>vivo: Configuración &gt; Más configuraciones (More settings) &gt; OTG (la ubicación varía según la versión). Esta opción se desactiva sola después de 5 minutos sin uso.</li>
+<li>Xiaomi, Redmi y POCO: en algunos modelos, Configuración &gt; Configuración adicional (Additional settings) &gt; OTG.</li>
+</ul>
+<h2>Desbloquea el teléfono antes de enchufar la cámara</h2>
+<ul>
+<li>Algunos teléfonos impiden nuevas conexiones USB mientras están bloqueados. Desbloquea el teléfono y vuelve a enchufar la cámara.</li>
+<li>En los teléfonos Samsung con One UI 7 o posterior, la opción <strong>Bloquear conexiones USB mientras está bloqueado</strong> (Block USB connections while locked), en Configuración &gt; Seguridad y privacidad &gt; Más configuraciones de seguridad (More security settings), viene activada de forma predeterminada. Mientras el teléfono está bloqueado, la carga funciona, pero los datos se bloquean.</li>
+<li>Con la <strong>Protección avanzada</strong> de Android activada, las nuevas conexiones de datos USB se bloquean mientras el teléfono está bloqueado. La carga sigue funcionando. Desbloquea el teléfono y luego enchufa la cámara.</li>
+</ul>
+<h2>Revisa el adaptador y el cable</h2>
+<ul>
+<li>Usa un cable de datos, no uno solo de carga. No todos los cables USB pueden transferir datos.</li>
+<li>Enchufa primero el adaptador OTG al teléfono y luego la cámara.</li>
+<li>Quita la funda del teléfono si impide que el adaptador entre del todo.</li>
+<li>Si tu cámara USB-C está enchufada directamente al teléfono, prueba con un adaptador de USB-C a USB-A. Algunas cámaras no reciben alimentación del teléfono de otra forma.</li>
+<li>Prueba con otro adaptador. Si puedes, comprueba también si la cámara funciona en otro teléfono o en una computadora.</li>
+</ul>
+<h2>¿Es un endoscopio Wi-Fi?</h2>
+<p>Si tu endoscopio se conecta al teléfono por Wi-Fi, no es una cámara USB, así que las apps de cámara USB no pueden mostrarlo. Los modelos Wi-Fi se usan con la app del propio fabricante, con el teléfono conectado a la red Wi-Fi de la cámara.</p>
+<h2>Cómo puede ayudarte Seewire</h2>
+<p>Seewire es una app de cámara USB para Android. Su “Diagnóstico de conexión” muestra en qué paso se detuvo la conexión, desde si el teléfono llega a ver el dispositivo USB hasta los permisos y el video, y qué revisar a continuación. Su función “Comprobar detección” vigila durante 15 segundos si el teléfono detecta la cámara cuando la enchufas. <a href="https://play.google.com/store/apps/details?id=com.toynine.seewire">Seewire en Google Play</a></p>
+<nav>Otras guías: <a href="camera-permission.html">El permiso no aparece o se deniega</a> · <a href="video-breaks-up.html">El video se entrecorta o se desconecta</a></nav>
+<footer>Wavefound · contact@wavefound.net</footer>
+</main>
+</body>
+</html>

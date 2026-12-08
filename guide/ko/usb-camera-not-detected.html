@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>안드로이드 폰에서 USB 내시경·카메라가 잡히지 않을 때</title>
+<meta name="description" content="폰이 USB 내시경·보어스코프·웹캠을 찾지 못하나요? USB 호스트(OTG) 지원, 설정의 OTG 스위치, 잠금 화면, 젠더와 케이블, Wi-Fi 카메라인지를 차례로 확인해 보세요.">
+<link rel="canonical" href="https://seewire.wavefound.net/guide/ko/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="en" href="https://seewire.wavefound.net/guide/en/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="es" href="https://seewire.wavefound.net/guide/es/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seewire.wavefound.net/guide/pt-BR/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="id" href="https://seewire.wavefound.net/guide/id/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="ru" href="https://seewire.wavefound.net/guide/ru/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="ko" href="https://seewire.wavefound.net/guide/ko/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="x-default" href="https://seewire.wavefound.net/guide/en/usb-camera-not-detected.html">
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --text: #1d2125; --muted: #5b6670; --line: #d9dee2; --accent: #087f76; --code: #f1f3f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111416; --text: #e7eaec; --muted: #a3adb4; --line: #2c3236; --accent: #3ccfc0; --code: #1c2124; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 16px; }
+h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 28px 0 8px; }
+p, ul, ol { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; overflow-wrap: anywhere; }
+.table { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+nav { font-size: 0.92rem; color: var(--muted); }
+nav a { margin-right: 12px; }
+footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
+.old { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../en/usb-camera-not-detected.html" hreflang="en" lang="en">English</a><a href="../es/usb-camera-not-detected.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/usb-camera-not-detected.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../id/usb-camera-not-detected.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../ru/usb-camera-not-detected.html" hreflang="ru" lang="ru">Русский</a></nav>
+<h1>안드로이드 폰에서 USB 내시경·카메라가 잡히지 않을 때</h1>
+<p>카메라 앱이 USB 기기를 찾지 못했다고 하면, 폰 자체가 아직 카메라를 찾지 못한 거예요. 앱에 닿기 전 단계의 문제예요. 아래는 흔한 원인을 차례로 확인하는 방법이에요.</p>
+<h2>폰이 USB 기기(OTG)를 지원하나요?</h2>
+<ul>
+<li>Android 폰은 USB 호스트 모드(OTG라고도 해요)로 USB 카메라를 연결해요. Android 개발자 문서는 모든 Android 기기가 이를 지원한다고 보장되지는 않는다고 적고 있어요.</li>
+<li>폰이 USB 기기 연결(OTG)을 지원하지 않는다고 알려 오면 USB 카메라를 쓸 수 없는 폰일 수 있어요.</li>
+</ul>
+<h2>설정에서 OTG 켜기</h2>
+<p>어떤 폰은 설정에서 OTG를 켜야 USB 카메라를 찾아요. 그중 일부는 몇 분 동안 쓰지 않으면 스위치가 저절로 꺼지니, 켠 뒤 바로 카메라를 꽂아 주세요. 메뉴 이름은 폰과 버전마다 다를 수 있어요. 예를 들면 이래요.</p>
+<ul>
+<li>OPPO: 설정 &gt; 추가 설정(Additional Settings) &gt; OTG 연결(OTG Connection)</li>
+<li>OnePlus: 설정 &gt; 추가 설정(Additional settings) &gt; OTG 연결(OTG connection), 옛 버전은 설정 &gt; 시스템(System) &gt; OTG 저장소(OTG storage). 10분 동안 쓰지 않으면 저절로 꺼져요.</li>
+<li>vivo: 설정 &gt; 추가 설정(More settings) &gt; OTG(위치는 버전마다 달라요). 5분 동안 쓰지 않으면 저절로 꺼져요.</li>
+<li>Xiaomi·Redmi·POCO: 일부 모델은 설정 &gt; 추가 설정(Additional settings) &gt; OTG</li>
+</ul>
+<h2>잠금을 푼 뒤 꽂기</h2>
+<ul>
+<li>잠금 상태에서 꽂으면 연결을 막는 폰이 있어요. 잠금을 푼 뒤 다시 꽂아 주세요.</li>
+<li>One UI 7 이상의 삼성 폰은 잠금 중 USB 연결을 막는 설정(Block USB connections while locked)이 처음부터 켜져 있어요. 위치는 설정 &gt; 보안 및 개인정보 보호 &gt; 기타 보안 설정(More security settings)이에요. 잠긴 동안 충전은 되지만 데이터는 막혀요.</li>
+<li>Android <strong>고급 보호</strong>가 켜져 있으면 잠금 상태에서는 새 USB 데이터 연결이 막혀요. 충전은 돼요. 잠금을 푼 뒤 꽂아 주세요.</li>
+</ul>
+<h2>젠더와 케이블 확인</h2>
+<ul>
+<li>충전 전용이 아닌 데이터 케이블을 써 주세요. 모든 USB 케이블이 데이터를 전송할 수 있는 것은 아니에요.</li>
+<li>OTG 젠더를 먼저 폰에 꽂은 뒤 카메라를 꽂아 주세요.</li>
+<li>폰 케이스 때문에 젠더가 끝까지 들어가지 않으면 케이스를 벗겨 주세요.</li>
+<li>USB-C 카메라를 폰에 바로 꽂았다면 USB-C를 USB-A로 바꾸는 젠더를 거쳐 꽂아 보세요. 일부 카메라는 그래야 폰이 전원을 줘요.</li>
+<li>다른 젠더로도 해 보세요. 할 수 있다면 카메라가 다른 폰이나 컴퓨터에서 되는지도 확인해 주세요.</li>
+</ul>
+<h2>Wi-Fi 내시경인가요?</h2>
+<p>내시경이 폰과 Wi-Fi로 연결된다면 USB 카메라가 아니어서 USB 카메라 앱으로는 볼 수 없어요. Wi-Fi 제품은 폰을 카메라의 Wi-Fi에 연결한 뒤 제조사의 앱으로 봐요.</p>
+<h2>Seewire가 도울 수 있는 것</h2>
+<p>Seewire는 Android용 USB 카메라 앱이에요. 연결 진단은 폰이 USB 기기를 보는지부터 권한·영상까지, 어느 단계에서 연결이 막혔는지와 다음에 확인할 것을 보여 줘요. [꽂기 확인]은 카메라를 꽂을 때 폰이 알아채는지 15초 동안 지켜봐요. <a href="https://play.google.com/store/apps/details?id=com.toynine.seewire">Google Play의 Seewire</a></p>
+<nav>다른 글: <a href="camera-permission.html">권한 요청이 안 뜨거나 거절될 때</a> · <a href="video-breaks-up.html">영상이 깨지거나 끊길 때</a></nav>
+<footer>Wavefound · contact@wavefound.net</footer>
+</main>
+</body>
+</html>

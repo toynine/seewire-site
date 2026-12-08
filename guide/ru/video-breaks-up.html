@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Видео с USB-эндоскопа на Android рассыпается, зависает или соединение постоянно прерывается</title>
+<meta name="description" content="Рваное или зависшее видео и постоянно прерывающееся соединение обычно связаны с питанием, плохим контактом, кабелем или хабом либо с разрешением, с которым телефон не справляется. Что можно попробовать.">
+<link rel="canonical" href="https://seewire.wavefound.net/guide/ru/video-breaks-up.html">
+<link rel="alternate" hreflang="en" href="https://seewire.wavefound.net/guide/en/video-breaks-up.html">
+<link rel="alternate" hreflang="es" href="https://seewire.wavefound.net/guide/es/video-breaks-up.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seewire.wavefound.net/guide/pt-BR/video-breaks-up.html">
+<link rel="alternate" hreflang="id" href="https://seewire.wavefound.net/guide/id/video-breaks-up.html">
+<link rel="alternate" hreflang="ru" href="https://seewire.wavefound.net/guide/ru/video-breaks-up.html">
+<link rel="alternate" hreflang="ko" href="https://seewire.wavefound.net/guide/ko/video-breaks-up.html">
+<link rel="alternate" hreflang="x-default" href="https://seewire.wavefound.net/guide/en/video-breaks-up.html">
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --text: #1d2125; --muted: #5b6670; --line: #d9dee2; --accent: #087f76; --code: #f1f3f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111416; --text: #e7eaec; --muted: #a3adb4; --line: #2c3236; --accent: #3ccfc0; --code: #1c2124; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 16px; }
+h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 28px 0 8px; }
+p, ul, ol { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; overflow-wrap: anywhere; }
+.table { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+nav { font-size: 0.92rem; color: var(--muted); }
+nav a { margin-right: 12px; }
+footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
+.old { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../en/video-breaks-up.html" hreflang="en" lang="en">English</a><a href="../es/video-breaks-up.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/video-breaks-up.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../id/video-breaks-up.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../ko/video-breaks-up.html" hreflang="ko" lang="ko">한국어</a></nav>
+<h1>Видео с USB-камеры рассыпается, зависает или соединение постоянно прерывается</h1>
+<p>Если USB-эндоскоп, бороскоп или веб-камера подключается, но видео рвётся, дёргается, зависает или соединение постоянно прерывается, причина обычно в питании, контактах, кабеле или самом USB-подключении. Эти проверки помогут сузить круг причин.</p>
+<h2>Соединение постоянно прерывается: питание и контакты</h2>
+<ul>
+<li>Если соединение постоянно прерывается, обычно это означает нехватку питания или плохой контакт. Попробуйте OTG-переходник с зарядкой или USB-хаб с питанием.</li>
+<li>Если камера отключается сразу после подключения, возможно, телефон не обеспечивает её достаточным питанием или где-то плохой контакт. Попробуйте короткий переходник или USB-хаб с питанием.</li>
+<li>Проверьте контакты переходника и кабеля и вставьте разъёмы до конца. Некоторые чехлы не дают вставить переходник до конца.</li>
+<li>Светодиодная подсветка камеры тоже питается от телефона. Если соединение прерывается, попробуйте подключиться ещё раз, повернув регулятор подсветки на меньшую яркость: это может помочь.</li>
+<li>Если и это не помогает, возможно, этот телефон и эта камера плохо работают вместе.</li>
+</ul>
+<h2>Видео рвётся или дёргается: разрешение и пропускная способность USB</h2>
+<ul>
+<li>Некоторые телефоны не справляются с более высокими разрешениями камеры по USB. Тогда видео дёргается или рассыпается, а при более низком разрешении идёт плавно. Попробуйте выбрать более низкое разрешение в приложении для камеры.</li>
+<li>Вставьте камеру напрямую в телефон, без хаба и кабеля-удлинителя, и извлеките другие USB-устройства.</li>
+<li>Если видеоданные поступают с повреждениями, попробуйте другой кабель или хаб.</li>
+</ul>
+<h2>Видео нет совсем</h2>
+<p>Извлеките камеру и вставьте её снова. Если это не поможет, проверьте кабель и питание.</p>
+<h2>Чем может помочь Seewire</h2>
+<p>Seewire — приложение для USB-камер на Android. Раздел «Диагностика подключения» показывает, на каком этапе произошёл сбой, а во время просмотра Seewire сообщает о разрывах соединения, потерях данных USB и разрешениях, с которыми этот телефон не справляется, и предлагает более низкое разрешение. <a href="https://play.google.com/store/apps/details?id=com.toynine.seewire">Seewire в Google Play</a></p>
+<nav>Другие статьи: <a href="usb-camera-not-detected.html">Камера не определяется</a> · <a href="camera-permission.html">Запрос разрешения не появляется или отклонён</a></nav>
+<footer>Wavefound · contact@wavefound.net</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>안드로이드에서 USB 내시경 영상이 깨지거나 멈추거나 자꾸 끊길 때</title>
+<meta name="description" content="영상이 찢기거나 멈추고 연결이 자꾸 끊기는 것은 대개 전원, 접촉, 케이블·허브, 폰이 따라가지 못하는 해상도 때문이에요. 해 볼 것을 정리했어요.">
+<link rel="canonical" href="https://seewire.wavefound.net/guide/ko/video-breaks-up.html">
+<link rel="alternate" hreflang="en" href="https://seewire.wavefound.net/guide/en/video-breaks-up.html">
+<link rel="alternate" hreflang="es" href="https://seewire.wavefound.net/guide/es/video-breaks-up.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seewire.wavefound.net/guide/pt-BR/video-breaks-up.html">
+<link rel="alternate" hreflang="id" href="https://seewire.wavefound.net/guide/id/video-breaks-up.html">
+<link rel="alternate" hreflang="ru" href="https://seewire.wavefound.net/guide/ru/video-breaks-up.html">
+<link rel="alternate" hreflang="ko" href="https://seewire.wavefound.net/guide/ko/video-breaks-up.html">
+<link rel="alternate" hreflang="x-default" href="https://seewire.wavefound.net/guide/en/video-breaks-up.html">
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --text: #1d2125; --muted: #5b6670; --line: #d9dee2; --accent: #087f76; --code: #f1f3f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111416; --text: #e7eaec; --muted: #a3adb4; --line: #2c3236; --accent: #3ccfc0; --code: #1c2124; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 16px; }
+h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 28px 0 8px; }
+p, ul, ol { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; overflow-wrap: anywhere; }
+.table { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+nav { font-size: 0.92rem; color: var(--muted); }
+nav a { margin-right: 12px; }
+footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
+.old { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../en/video-breaks-up.html" hreflang="en" lang="en">English</a><a href="../es/video-breaks-up.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/video-breaks-up.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../id/video-breaks-up.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../ru/video-breaks-up.html" hreflang="ru" lang="ru">Русский</a></nav>
+<h1>USB 카메라 영상이 깨지거나 멈추거나 자꾸 끊길 때</h1>
+<p>USB 내시경·보어스코프·웹캠이 연결은 되는데 영상이 찢기거나 끊기거나 멈추거나, 연결이 자꾸 끊긴다면 원인은 대개 전원, 접촉, 케이블, USB 연결 자체에 있어요. 아래를 차례로 확인해 보세요.</p>
+<h2>연결이 자꾸 끊길 때: 전원과 접촉</h2>
+<ul>
+<li>연결이 짧은 간격으로 반복해서 끊기면 전원이 부족하거나 접촉이 나쁠 가능성이 높아요. 충전 겸용 OTG 젠더나 전원 허브를 써 보세요.</li>
+<li>연결된 뒤 곧 끊기는 일이 되풀이되면 폰이 카메라에 전원을 충분히 주지 못하거나 접촉이 나쁠 수 있어요. 짧은 젠더나 전원이 있는 USB 허브로 꽂아 보세요.</li>
+<li>젠더·케이블 접촉을 확인하고 끝까지 꽂아 주세요. 폰 케이스 때문에 젠더가 덜 들어가는 경우가 있어요.</li>
+<li>카메라의 LED 조명도 폰의 전원을 써요. 연결이 끊기면 LED 다이얼을 돌려 밝기를 낮춘 채로 다시 해 보면 나아질 수 있어요.</li>
+<li>그래도 같으면 그 폰과 그 카메라는 함께 쓰기 어려울 수 있어요.</li>
+</ul>
+<h2>영상이 찢기거나 끊길 때: 해상도와 USB 대역폭</h2>
+<ul>
+<li>어떤 폰은 USB로 들어오는 높은 해상도의 데이터를 다 받지 못해요. 그러면 화면이 끊기거나 깨지고, 해상도를 낮추면 부드러워져요. 카메라 앱에서 해상도를 낮춰 보세요.</li>
+<li>허브나 연장선 없이 폰에 바로 꽂고, 다른 USB 기기를 빼 보세요.</li>
+<li>영상 데이터가 깨져서 들어오면 케이블이나 허브를 바꿔 보세요.</li>
+</ul>
+<h2>영상이 아예 나오지 않을 때</h2>
+<p>카메라를 뽑았다 다시 꽂아 보세요. 그래도 안 되면 케이블과 전원을 확인해 보세요.</p>
+<h2>Seewire가 도울 수 있는 것</h2>
+<p>Seewire는 Android용 USB 카메라 앱이에요. 연결 진단이 실패한 단계를 보여 주고, 영상을 보는 동안에도 연결이 끊긴 것, 빠진 USB 데이터, 이 폰이 따라가지 못하는 해상도를 알려 주며 더 낮은 해상도를 권해요. <a href="https://play.google.com/store/apps/details?id=com.toynine.seewire">Google Play의 Seewire</a></p>
+<nav>다른 글: <a href="usb-camera-not-detected.html">카메라가 잡히지 않을 때</a> · <a href="camera-permission.html">권한 요청이 안 뜨거나 거절될 때</a></nav>
+<footer>Wavefound · contact@wavefound.net</footer>
+</main>
+</body>
+</html>

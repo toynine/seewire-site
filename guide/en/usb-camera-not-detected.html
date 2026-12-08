@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>USB endoscope or camera not detected on an Android phone</title>
+<meta name="description" content="Your Android phone doesn&#x27;t detect a USB endoscope, borescope or webcam? Check USB host (OTG) support, the OTG switch in Settings, the lock screen, the adapter and cable, and whether the camera is a Wi-Fi model.">
+<link rel="canonical" href="https://seewire.wavefound.net/guide/en/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="en" href="https://seewire.wavefound.net/guide/en/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="es" href="https://seewire.wavefound.net/guide/es/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seewire.wavefound.net/guide/pt-BR/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="id" href="https://seewire.wavefound.net/guide/id/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="ru" href="https://seewire.wavefound.net/guide/ru/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="ko" href="https://seewire.wavefound.net/guide/ko/usb-camera-not-detected.html">
+<link rel="alternate" hreflang="x-default" href="https://seewire.wavefound.net/guide/en/usb-camera-not-detected.html">
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --text: #1d2125; --muted: #5b6670; --line: #d9dee2; --accent: #087f76; --code: #f1f3f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111416; --text: #e7eaec; --muted: #a3adb4; --line: #2c3236; --accent: #3ccfc0; --code: #1c2124; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 16px; }
+h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 28px 0 8px; }
+p, ul, ol { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; overflow-wrap: anywhere; }
+.table { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+nav { font-size: 0.92rem; color: var(--muted); }
+nav a { margin-right: 12px; }
+footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
+.old { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../es/usb-camera-not-detected.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/usb-camera-not-detected.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../id/usb-camera-not-detected.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../ru/usb-camera-not-detected.html" hreflang="ru" lang="ru">Русский</a><a href="../ko/usb-camera-not-detected.html" hreflang="ko" lang="ko">한국어</a></nav>
+<h1>USB endoscope or camera not detected on an Android phone</h1>
+<p>If a camera app says that no USB device was found, the phone itself hasn't detected the camera yet, so the problem comes before any app. These checks cover the most common causes.</p>
+<h2>Does the phone support USB devices (OTG)?</h2>
+<ul>
+<li>Android phones connect USB cameras in USB host mode, also called OTG. Android's developer documentation notes that not all Android devices are guaranteed to support it.</li>
+<li>If a phone says it doesn't support USB devices (OTG), it may not work with USB cameras.</li>
+</ul>
+<h2>Turn on OTG in Settings</h2>
+<p>Some phones need OTG turned on in Settings before a USB camera is detected. On some of them the switch turns itself off after a few minutes without use, so turn it on and plug the camera in right away. Menu names can differ by phone and version, for example:</p>
+<ul>
+<li>OPPO: Settings &gt; Additional Settings &gt; OTG Connection.</li>
+<li>OnePlus: Settings &gt; Additional settings &gt; OTG connection (on older versions, Settings &gt; System &gt; OTG storage). It turns itself off after 10 minutes without use.</li>
+<li>vivo: Settings &gt; More settings &gt; OTG (the place differs by version). It turns itself off after 5 minutes without use.</li>
+<li>Xiaomi, Redmi and POCO: on some models, Settings &gt; Additional settings &gt; OTG.</li>
+</ul>
+<h2>Unlock the phone before you plug in</h2>
+<ul>
+<li>Some phones block new USB connections while locked. Unlock the phone, then plug the camera in again.</li>
+<li>Samsung phones with One UI 7 or later have <strong>Block USB connections while locked</strong> turned on by default (Settings &gt; Security and privacy &gt; More security settings). While the phone is locked, charging works but data is blocked.</li>
+<li>With Android <strong>Advanced Protection</strong> on, new USB data connections are blocked while the phone is locked. Charging still works. Unlock the phone, then plug the camera in.</li>
+</ul>
+<h2>Check the adapter and cable</h2>
+<ul>
+<li>Use a data cable, not a charge-only one. Not all USB cables can transfer data.</li>
+<li>Plug the OTG adapter into the phone first, then the camera.</li>
+<li>Take off the phone case if it keeps the adapter from going all the way in.</li>
+<li>If you plugged a USB-C camera straight into the phone, try going through a USB-C to USB-A adapter. Some cameras don't get power from the phone otherwise.</li>
+<li>Try a different adapter. If you can, also check whether the camera works on another phone or a computer.</li>
+</ul>
+<h2>Is it a Wi-Fi endoscope?</h2>
+<p>If your endoscope connects to the phone over Wi-Fi, it isn't a USB camera, so USB camera apps can't show it. Wi-Fi models are used with the maker's own app, with the phone connected to the camera's Wi-Fi network.</p>
+<h2>How Seewire can help</h2>
+<p>Seewire is a USB camera app for Android. Its Connection diagnostics shows which step stopped the connection, from whether the phone sees the USB device at all to the permissions and the video, and what to check next. Its Plug-in check watches for 15 seconds whether the phone notices the camera when you plug it in. <a href="https://play.google.com/store/apps/details?id=com.toynine.seewire">Seewire on Google Play</a></p>
+<nav>Other guides: <a href="camera-permission.html">Permission doesn&#x27;t appear or is denied</a> · <a href="video-breaks-up.html">Video breaks up or disconnects</a></nav>
+<footer>Wavefound · contact@wavefound.net</footer>
+</main>
+</body>
+</html>

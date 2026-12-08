@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Запрос разрешения для USB-камеры на Android не появляется или отклонён</title>
+<meta name="description" content="Почему Android запрашивает разрешение на доступ к камере для USB-камер, что делать, если окно с запросом разрешения не появляется, переключатель «Доступ к камере» и известная проблема Android 10.">
+<link rel="canonical" href="https://seewire.wavefound.net/guide/ru/camera-permission.html">
+<link rel="alternate" hreflang="en" href="https://seewire.wavefound.net/guide/en/camera-permission.html">
+<link rel="alternate" hreflang="es" href="https://seewire.wavefound.net/guide/es/camera-permission.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seewire.wavefound.net/guide/pt-BR/camera-permission.html">
+<link rel="alternate" hreflang="id" href="https://seewire.wavefound.net/guide/id/camera-permission.html">
+<link rel="alternate" hreflang="ru" href="https://seewire.wavefound.net/guide/ru/camera-permission.html">
+<link rel="alternate" hreflang="ko" href="https://seewire.wavefound.net/guide/ko/camera-permission.html">
+<link rel="alternate" hreflang="x-default" href="https://seewire.wavefound.net/guide/en/camera-permission.html">
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --text: #1d2125; --muted: #5b6670; --line: #d9dee2; --accent: #087f76; --code: #f1f3f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111416; --text: #e7eaec; --muted: #a3adb4; --line: #2c3236; --accent: #3ccfc0; --code: #1c2124; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 16px; }
+h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 28px 0 8px; }
+p, ul, ol { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; overflow-wrap: anywhere; }
+.table { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+nav { font-size: 0.92rem; color: var(--muted); }
+nav a { margin-right: 12px; }
+footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
+.old { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../en/camera-permission.html" hreflang="en" lang="en">English</a><a href="../es/camera-permission.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/camera-permission.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../id/camera-permission.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../ko/camera-permission.html" hreflang="ko" lang="ko">한국어</a></nav>
+<h1>Запрос разрешения для USB-камеры не появляется или отклонён</h1>
+<p>Чтобы показать изображение с USB-эндоскопа, бороскопа или веб-камеры, приложению для Android нужны разрешения двух видов: разрешение на доступ к камере и доступ к USB-устройству. Если нет хотя бы одного из них, камеру нельзя открыть, даже если телефон её обнаружил.</p>
+<h2>Android запрашивает разрешение на доступ к камере и для USB-камер</h2>
+<ul>
+<li>В Android 9 и новее приложениям нужно разрешение на доступ к камере, чтобы открыть USB-камеру, даже если они вообще не используют камеру самого телефона.</li>
+<li>Если при вставке камеры появится окно с запросом разрешения, нажмите <strong>При использовании приложения</strong>.</li>
+<li>Если окно не появится, разрешите приложению доступ к камере в настройках разрешений приложений на телефоне.</li>
+<li>Затем Android спрашивает, можно ли приложению использовать USB-устройство. Разрешите его использование. На большинстве телефонов, если выбрать, чтобы для этого устройства всегда открывалось это приложение, в следующий раз этот вопрос не появится.</li>
+</ul>
+<h2>Переключатель «Доступ к камере» (Android 12 и новее)</h2>
+<p>Если в быстрых настройках отключён <strong>Доступ к камере</strong>, USB-камеры тоже блокируются. Включите его и повторите попытку.</p>
+<h2>Android 10: в разрешении сразу отказано</h2>
+<p>На некоторых телефонах Android 10 сразу отказывает в разрешении на доступ к USB-камере, не показывая окна. Это проблема в самом Android 10, поэтому она возникает даже на телефонах с обновлениями безопасности, а приложения не могут её исправить. Если для телефона доступно обновление до Android 11 или новее, после обновления камера может заработать.</p>
+<h2>Чем может помочь Seewire</h2>
+<p>Seewire — приложение для USB-камер на Android. Раздел «Диагностика подключения» показывает, на каком этапе остановилось подключение — в том числе дано ли разрешение на доступ к камере и разрешён ли доступ к USB — и что проверить дальше. <a href="https://play.google.com/store/apps/details?id=com.toynine.seewire">Seewire в Google Play</a></p>
+<nav>Другие статьи: <a href="usb-camera-not-detected.html">Камера не определяется</a> · <a href="video-breaks-up.html">Видео рассыпается или прерывается</a></nav>
+<footer>Wavefound · contact@wavefound.net</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>USB camera permission doesn&#x27;t appear or is denied on Android</title>
+<meta name="description" content="Why Android asks for the camera permission for USB cameras, what to do when the permission window doesn&#x27;t appear, the Camera access switch, and a known Android 10 problem.">
+<link rel="canonical" href="https://seewire.wavefound.net/guide/en/camera-permission.html">
+<link rel="alternate" hreflang="en" href="https://seewire.wavefound.net/guide/en/camera-permission.html">
+<link rel="alternate" hreflang="es" href="https://seewire.wavefound.net/guide/es/camera-permission.html">
+<link rel="alternate" hreflang="pt-BR" href="https://seewire.wavefound.net/guide/pt-BR/camera-permission.html">
+<link rel="alternate" hreflang="id" href="https://seewire.wavefound.net/guide/id/camera-permission.html">
+<link rel="alternate" hreflang="ru" href="https://seewire.wavefound.net/guide/ru/camera-permission.html">
+<link rel="alternate" hreflang="ko" href="https://seewire.wavefound.net/guide/ko/camera-permission.html">
+<link rel="alternate" hreflang="x-default" href="https://seewire.wavefound.net/guide/en/camera-permission.html">
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --text: #1d2125; --muted: #5b6670; --line: #d9dee2; --accent: #087f76; --code: #f1f3f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111416; --text: #e7eaec; --muted: #a3adb4; --line: #2c3236; --accent: #3ccfc0; --code: #1c2124; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 16px; }
+h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 28px 0 8px; }
+p, ul, ol { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; overflow-wrap: anywhere; }
+.table { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+nav { font-size: 0.92rem; color: var(--muted); }
+nav a { margin-right: 12px; }
+footer { margin-top: 48px; font-size: 0.88rem; color: var(--muted); }
+.old { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../es/camera-permission.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/camera-permission.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../id/camera-permission.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../ru/camera-permission.html" hreflang="ru" lang="ru">Русский</a><a href="../ko/camera-permission.html" hreflang="ko" lang="ko">한국어</a></nav>
+<h1>USB camera permission doesn't appear or is denied</h1>
+<p>To show a USB endoscope, borescope or webcam, an Android app needs two kinds of permission: the camera permission and access to the USB device. If either is missing, the camera can't be opened even though the phone has detected it.</p>
+<h2>Android asks for the camera permission for USB cameras too</h2>
+<ul>
+<li>On Android 9 and later, apps need the camera permission to open a USB camera, even if they never use the phone's own camera.</li>
+<li>When you plug in the camera and a permission window appears, tap <strong>While using the app</strong>.</li>
+<li>If no window appears, allow the camera permission for the app in your phone's app permission settings.</li>
+<li>Android then asks whether the app may use the USB device. Allow it. On most phones, choosing to always open that app for the device skips this question next time.</li>
+</ul>
+<h2>The Camera access switch (Android 12 and later)</h2>
+<p>If <strong>Camera access</strong> is off in Quick Settings, USB cameras are blocked too. Turn it on and try again.</p>
+<h2>Android 10: permission refused right away</h2>
+<p>On some phones, Android 10 refuses USB camera permission right away, without showing a window. This is a problem in Android 10 itself, so it happens even on phones with security updates, and apps can't fix it. If an update to Android 11 or later is available for the phone, it may work after updating.</p>
+<h2>How Seewire can help</h2>
+<p>Seewire is a USB camera app for Android. Its Connection diagnostics shows which step stopped the connection, including whether the camera permission and USB access were allowed, and what to check next. <a href="https://play.google.com/store/apps/details?id=com.toynine.seewire">Seewire on Google Play</a></p>
+<nav>Other guides: <a href="usb-camera-not-detected.html">Camera not detected</a> · <a href="video-breaks-up.html">Video breaks up or disconnects</a></nav>
+<footer>Wavefound · contact@wavefound.net</footer>
+</main>
+</body>
+</html>
